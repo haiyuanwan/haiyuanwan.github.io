@@ -22,7 +22,12 @@ I am actively looking for research collaborations and discussions. Feel free to 
 {% include research-metrics.html %}
 
 # 🔥 News
+- *2026.11*: 🖥️ Two new preprints on GUI agents. [**GUI-JEV**](#paper-gui-jev) predicts actions directly from screenshots, and [**Harness Tax**](#paper-harness-tax) studies how the choice of interface affects agent performance.
+- *2026.11*: 🧩 [**Uni-MOPD**](#paper-uni-mopd) combines multimodal specialists into one model through merging and distillation. [Research blog](https://amberheart.github.io/Uni-MOPD/articles/) · [Models](https://huggingface.co/collections/AmberHeart/uni-mopd)
+- *2026.11*: 🤖 [**ROSWORLD**](#paper-rosworld) tests whether agents can complete the same desktop tasks when a simulated robot operates the keyboard and mouse. [Watch the demo](https://miles629.github.io/ROSWORLD/#demo)
 - *2026.10*: 💼 I joined **JD Explore Academy** as an **Intern (TGT Talent Program)** in the **VLM Foundation Model Team**.
+- *2026.10*: 🧪 [**RoboChemGym**](#paper-robochemgym) turns chemistry protocols into simulated lab tasks for robots. [Code](https://github.com/Xeraphael/RoboChemGym)
+- *2026.08*: 📝 In [**Beyond Imitation**](#paper-r2-opd), we use reasoning progress to decide which parts of a student model’s response to train on during on-policy distillation.
 - *2026.06*: 🎬 [**HappyOyster 1.0**](#demo-happyoyster) released — a project I contributed to during my Alibaba ATH Token Foundry internship.
 - *2026.06*: 🎉 One paper accepted to the **3rd AI for Math Workshop: Toward Self-Evolving Scientific Agents** at **ICML 2026** ([P1-VL](#paper-p1-vl)).
 - *2026.04*: 🎉 One paper accepted to **IJCAI 2026** (SDFLoRA).
@@ -94,6 +99,101 @@ Shanghai AI Lab PRIME-RL Team · **Haiyuan Wan**
 </div>
 
 # 📝 Selected Publications
+
+<div class='paper-box' id="paper-gui-jev"><div class='paper-box-image'><div class="paper-figure"><div class="badge">arXiv 2026</div><a href="images/papers/gui-jev.png"><img src="images/papers/gui-jev.png" alt="GUI-JEV action selection and grounding" loading="lazy" width="100%"></a></div></div>
+<div class='paper-box-text' markdown="1">
+
+**GUI-JEV: Grounded Action Selection for Fast GUI Automation.**
+
+Shuai Dong†, Ziyue Wang†, Ji Zhao†, Yongfu Zhu†, Wenzheng Chang†, Caoyuan Ma†, **Haiyuan Wan**†, Taiqiang Wu, Xuehui Wang, Kanghui Tian, Xiangnan Wu, Congcong Wang, Kaiwen Tuo, Hongrui Wu, Siyuan Wang, Wenqi Shao, Zhongyu Wei, Jiaqi Wang.
+
+<span style="color:#c00000">(† equal contribution) <strong>arXiv</strong>, 2026.</span>
+
+[<i class="fas fa-file-pdf"></i> **Paper**](https://arxiv.org/pdf/2611.35786) &nbsp;·&nbsp;
+[<i class="fab fa-github"></i> **Code**](https://github.com/XD111ds/GUI-JEV-REPO) &nbsp;·&nbsp;
+[<img src="images/icons/huggingface.svg" alt="" style="height:1em;vertical-align:-0.15em"> **Model**](https://huggingface.co/shuai22/gui-jev) &nbsp;·&nbsp;
+[<i class="fas fa-tasks"></i> **Benchmark**](https://github.com/XD111ds/GUI-JEV-REPO/tree/main/benchmark/data)
+</div>
+</div>
+
+<div class='paper-box' id="paper-harness-tax"><div class='paper-box-image'><div class="paper-figure"><div class="badge">arXiv 2026</div><a href="images/papers/harness-tax.png"><img src="images/papers/harness-tax.png" alt="GUI agent scores across harness configurations" loading="lazy" width="100%"></a></div></div>
+<div class='paper-box-text' markdown="1">
+
+**Harness Tax for GUI Agents.**
+
+Ji Zhao†, Taiqiang Wu†, Xinlei Yu, Caoyuan Ma, **Haiyuan Wan**, Wenzheng Chang, Hongyang Li, Shuai Dong, Wenpu Liu, Jinghao Zhang, Zheming Liang, Yuqi Xu, Ziyue Wang, Haowen Hou, Dianyi Wang, Jun Yu, Yufei Gu, Zeke Xie, Ngai Wong, Xuehui Wang, Yongfu Zhu, Jiaqi Wang, Wenqi Shao.
+
+<span style="color:#c00000">(† equal contribution) <strong>arXiv</strong>, 2026.</span>
+
+[<i class="fas fa-globe"></i> **Project**](https://masslab-sii.github.io/Harness2/) &nbsp;·&nbsp;
+[<i class="fas fa-file-pdf"></i> **Paper**](https://arxiv.org/pdf/2611.36377) &nbsp;·&nbsp;
+[<i class="fab fa-github"></i> **Code**](https://github.com/MassLab-SII/Harness2) &nbsp;·&nbsp;
+[<i class="fas fa-trophy"></i> **Leaderboard**](https://masslab-sii.github.io/Harness2/#leaderboard) &nbsp;·&nbsp;
+[<i class="fas fa-chart-bar"></i> **Explorer**](https://masslab-sii.github.io/Harness2/#explorer)
+</div>
+</div>
+
+<div class='paper-box' id="paper-uni-mopd"><div class='paper-box-image'><div class="paper-figure"><div class="badge">arXiv 2026</div><a href="images/papers/uni-mopd.png"><img src="images/papers/uni-mopd.png" alt="Uni-MOPD model merging and distillation pipeline" loading="lazy" width="100%"></a></div></div>
+<div class='paper-box-text' markdown="1">
+
+**Strong Starts, Simple Recipes: Unified Multi-Teacher On-Policy Distillation from Multimodal Specialists.**
+
+Wenzheng Chang, Taiqiang Wu, Yuqi Xu, Yongfu Zhu, Zelin Peng, Ji Zhao, Shuai Dong, Wenpu Liu, Caoyuan Ma, Xuehui Wang, Ziyue Wang, Weichu Xie, **Haiyuan Wan**, Ngai Wong, Tong He, Wenqi Shao, Jiaqi Wang.
+
+<span style="color:#c00000"><strong>arXiv</strong>, 2026.</span>
+
+[<i class="fas fa-globe"></i> **Project**](https://amberheart.github.io/Uni-MOPD/) &nbsp;·&nbsp;
+[<i class="fas fa-file-pdf"></i> **Paper**](https://arxiv.org/pdf/2611.34397) &nbsp;·&nbsp;
+[<i class="fab fa-github"></i> **Code**](https://github.com/AmberHeart/Uni-MOPD) &nbsp;·&nbsp;
+[<i class="fas fa-pen"></i> **Blog**](https://amberheart.github.io/Uni-MOPD/articles/) &nbsp;·&nbsp;
+[<img src="images/icons/huggingface.svg" alt="" style="height:1em;vertical-align:-0.15em"> **Models**](https://huggingface.co/collections/AmberHeart/uni-mopd) &nbsp;·&nbsp;
+[<i class="fas fa-cubes"></i> **ModelScope**](https://modelscope.cn/collections/AmberHeart/Uni-MOPD)
+</div>
+</div>
+
+<div class='paper-box' id="paper-rosworld"><div class='paper-box-image'><div class="paper-figure"><div class="badge">arXiv 2026</div><a href="images/papers/rosworld.png"><img src="images/papers/rosworld.png" alt="ROSWORLD digital and robotic execution paths" loading="lazy" width="100%"></a></div></div>
+<div class='paper-box-text' markdown="1">
+
+**ROSWORLD: When Digital Task Competence Meets Physical Execution.**
+
+Caoyuan Ma†, Wendi Liu†, Zhimin Zhang, Muyao Niu, Yujie Lu, Zengxi Zhang, Ji Zhao, Shuai Dong, Wenpu Liu, Ziyue Wang, Wenzheng Chang, Taiqiang Wu, Weichu Xie, Yuqi Xu, **Haiyuan Wan**, Xuehui Wang, Jiaqi Wang, Wenqi Shao, Yinqiang Zheng.
+
+<span style="color:#c00000">(† equal contribution) <strong>arXiv</strong>, 2026.</span>
+
+[<i class="fas fa-globe"></i> **Project**](https://miles629.github.io/ROSWORLD/) &nbsp;·&nbsp;
+[<i class="fas fa-file-pdf"></i> **Paper**](https://arxiv.org/pdf/2611.27467) &nbsp;·&nbsp;
+[<i class="fab fa-github"></i> **Code**](https://github.com/lwdQAQ/ROSWorld) &nbsp;·&nbsp;
+[<i class="fas fa-play-circle"></i> **Demo**](https://miles629.github.io/ROSWORLD/#demo)
+</div>
+</div>
+
+<div class='paper-box' id="paper-robochemgym"><div class='paper-box-image'><div class="paper-figure"><div class="badge">arXiv 2026</div><a href="images/papers/robochemgym.png"><img src="images/papers/robochemgym.png" alt="RoboChemGym simulated laboratory and manipulation tasks" loading="lazy" width="100%"></a></div></div>
+<div class='paper-box-text' markdown="1">
+
+**RoboChemGym: A Protocol-Driven Generative Simulation Framework for Long-Horizon Chemical Manipulation.**
+
+Chenxi Li†, **Haiyuan Wan**†, Rui Li, Jingyuan Li, Sha Zhang, Bohan Feng, Jianbao Cao, Zhangrui Zhao, Di Hu, Wangmeng Zuo, Shixiang Tang, Minting Pan, Dongzhan Zhou.
+
+<span style="color:#c00000">(† equal contribution) <strong>arXiv</strong>, 2026.</span>
+
+[<i class="fas fa-file-pdf"></i> **Paper**](https://arxiv.org/pdf/2610.02708) &nbsp;·&nbsp;
+[<i class="fab fa-github"></i> **Code**](https://github.com/Xeraphael/RoboChemGym)
+</div>
+</div>
+
+<div class='paper-box' id="paper-r2-opd"><div class='paper-box-image'><div class="paper-figure"><div class="badge">arXiv 2026</div><a href="images/papers/r2-opd.png"><img src="images/papers/r2-opd.png" alt="Reasoning-progress-aware filtering for on-policy distillation" loading="lazy" width="100%"></a></div></div>
+<div class='paper-box-text' markdown="1">
+
+**Beyond Imitation: Filtering On-Policy Distillation by Reasoning Progress.**
+
+Chen Yang†, **Haiyuan Wan**†, Rengrong Xiong, Yize Chen, Danny H. K. Tsang.
+
+<span style="color:#c00000">(† equal contribution) <strong>arXiv</strong>, 2026.</span>
+
+[<i class="fas fa-file-pdf"></i> **Paper**](https://arxiv.org/pdf/2608.19408) &nbsp;·&nbsp;
+[<img src="images/icons/huggingface.svg" alt="" style="height:1em;vertical-align:-0.15em"> **Hugging Face**](https://huggingface.co/papers/2608.19408)
+</div>
+</div>
 
 <div class='paper-box' id="paper-deepresearch-arena"><div class='paper-box-image'><div><div class="badge">AAAI 2026</div><img src='images/papers/deepresearcharena.png' alt="DeepResearch Arena" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
@@ -286,6 +386,8 @@ Shanghai AI Lab Physical Intelligence Center · **Haiyuan Wan** (Core Contributo
 
 ## Talent Programs
 - **Jingdong Top Young Technical Genius (TGT) Program (京东TGT人才计划)**
+- **Xiaomi MiPlus Talent Program (小米 MiPlus 人才计划)** · Internship offer
+- **ByteDance Seed** · Internship offer
 
 </div>
 

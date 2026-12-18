@@ -105,6 +105,24 @@ h1:before, .anchor:before {
     font-size: .8em;
 }
 
+#-selected-publications {
+    scroll-margin-top: 2rem;
+}
+
+.paper-box-text a {
+    white-space: nowrap;
+}
+
+.paper-figure > a {
+    display: block;
+}
+
+.paper-figure .badge {
+    position: static;
+    display: inline-block;
+    margin: 0 0 .45em;
+}
+
 .internship-logos {
     display: flex;
     flex-wrap: wrap;
