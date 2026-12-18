@@ -22,7 +22,7 @@ I am actively looking for research collaborations and discussions. Feel free to 
 {% include research-metrics.html %}
 
 # 🔥 News
-- *2026.12*: 🎙️ We open-sourced [**AnyDive**](https://github.com/jd-opensource/AnyDive) for real-time voice control of computers, phones, and simulated robots. [Demo](#demo-anydive)
+- *2026.12*: 🎙️ [**AnyDive**](https://github.com/jd-opensource/AnyDive) — A unified Anything-Use Agent (AUA) framework by Joy Future Academy for real-time, interruptible voice control of computers, phones, and robots. [Demo](#demo-anydive)
 - *2026.11*: 🖥️ Two new preprints on GUI agents. [**GUI-JEV**](#paper-gui-jev) predicts actions directly from screenshots, and [**Harness Tax**](#paper-harness-tax) studies how the choice of interface affects agent performance.
 - *2026.11*: 🧩 [**Uni-MOPD**](#paper-uni-mopd) combines multimodal specialists into one model through merging and distillation. [Research blog](https://amberheart.github.io/Uni-MOPD/articles/) · [Models](https://huggingface.co/collections/AmberHeart/uni-mopd)
 - *2026.11*: 🤖 [**ROSWORLD**](#paper-rosworld) tests whether agents can complete the same desktop tasks when a simulated robot operates the keyboard and mouse. [Watch the demo](https://miles629.github.io/ROSWORLD/#demo)
@@ -332,7 +332,7 @@ Jianbao Cao†, Zhangrui Zhao†, Bohan Feng†, Zixuan Hu, Rui Li, **Haiyuan Wa
 
 Joy Future Academy · **Haiyuan Wan** (Contributor)
 
-AnyDive lets you control computers, phones, and simulated robots by voice. You can interrupt a task mid-action, correct a step, and ask the agent to continue.
+A unified Anything-Use Agent (AUA) framework by Joy Future Academy for real-time, interruptible voice control of computers, phones, and robots.
 
 [<i class="fab fa-github"></i> **Code**](https://github.com/jd-opensource/AnyDive) &nbsp;·&nbsp;
 [<i class="fas fa-play-circle"></i> **Demo video**](https://github.com/jd-opensource/AnyDive/blob/main/docs/media/AnyDive-Full.mp4) &nbsp;·&nbsp;
