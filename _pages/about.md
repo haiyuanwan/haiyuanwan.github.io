@@ -8,13 +8,6 @@ redirect_from:
   - /about.html
 ---
 
-{% if site.google_scholar_stats_use_cdn %}
-{% assign gsDataBaseUrl = "https://cdn.jsdelivr.net/gh/" | append: site.repository | append: "@" %}
-{% else %}
-{% assign gsDataBaseUrl = "https://raw.githubusercontent.com/" | append: site.repository | append: "/" %}
-{% endif %}
-{% assign url = gsDataBaseUrl | append: "google-scholar-stats/gs_data_shieldsio.json" %}
-
 # 👋 About Me
 <span class='anchor' id='about-me'></span>
 
@@ -25,6 +18,8 @@ Since October 2026, I have been an intern in the Jingdong Top Young Technical Ge
 My recent work spans scientific reasoning, world models and embodied AI, multi-agent systems, and efficient / continual LLMs.
 
 I am actively looking for research collaborations and discussions. Feel free to reach out! ([wanhy24@mails.tsinghua.edu.cn](mailto:wanhy24@mails.tsinghua.edu.cn)).
+
+{% include research-metrics.html %}
 
 # 🔥 News
 - *2026.10*: 💼 I joined **JD Explore Academy** as an **Intern (TGT Talent Program)** in the **VLM Foundation Model Team**.

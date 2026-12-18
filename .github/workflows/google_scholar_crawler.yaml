@@ -1,28 +1,63 @@
-name: Get Citation Data
+name: Refresh homepage metrics
 
-# Auto triggers (page_build + daily schedule) disabled; run manually from the Actions tab when needed.
 on:
   workflow_dispatch:
+  schedule:
+    - cron: '17 * * * *'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: homepage-metrics
+  cancel-in-progress: false
 
 jobs:
-  build:
+  update:
     runs-on: ubuntu-latest
+    timeout-minutes: 8
     steps:
-    - uses: actions/checkout@v2
-    - name: Install Reqs
-      run: |
-        sudo apt-get install python3-setuptools
-    - name: Run
-      run: |
-        cd ./google_scholar_crawler
-        pip3 install -r requirements.txt
-        python3 main.py
-        cd ./results
-        git init
-        git config --local user.name "${GITHUB_ACTOR}"
-        export remote_repo="https://${GITHUB_ACTOR}:${{ secrets.GITHUB_TOKEN }}@github.com/${GITHUB_REPOSITORY}.git"
-        git add *.json
-        git commit -m "Updated Citation Data"
-        git push "${remote_repo}" HEAD:google-scholar-stats --force
-      env: 
-        GOOGLE_SCHOLAR_ID: ${{ secrets.GOOGLE_SCHOLAR_ID }}
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          ref: main
+          sparse-checkout: |
+            google_scholar_crawler
+            _data
+      - name: Load previous snapshot
+        run: |
+          if test -n "$(git ls-remote --heads origin refs/heads/homepage-metrics)"; then
+            git fetch --depth=1 origin refs/heads/homepage-metrics
+            git show FETCH_HEAD:metrics.json > "$RUNNER_TEMP/metrics.json"
+            git rev-parse FETCH_HEAD > "$RUNNER_TEMP/parent"
+          else
+            git ls-remote origin HEAD > /dev/null
+          fi
+      - name: Read public metrics
+        env:
+          GH_TOKEN: ${{ github.token }}
+          MODE: ${{ github.event_name == 'schedule' && 'hourly' || 'manual' }}
+        run: |
+          python3 google_scholar_crawler/metrics.py "$RUNNER_TEMP/metrics.json" --mode "$MODE" || {
+            status=$?
+            if [ "$status" -ne 2 ]; then exit "$status"; fi
+            touch "$RUNNER_TEMP/partial"
+          }
+      - name: Publish only the metrics file
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          if test -f "$RUNNER_TEMP/parent"; then
+            git switch --detach "$(cat "$RUNNER_TEMP/parent")"
+          else
+            git switch --orphan homepage-metrics
+          fi
+          cp "$RUNNER_TEMP/metrics.json" metrics.json
+          git add -- metrics.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Refresh public homepage metrics"
+            git push origin HEAD:refs/heads/homepage-metrics
+          fi
+          if test -f "$RUNNER_TEMP/partial"; then
+            echo "::error::At least one source failed. Previous values retained for that source."
+            exit 1
+          fi

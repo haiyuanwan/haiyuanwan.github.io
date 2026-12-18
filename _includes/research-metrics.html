@@ -1,0 +1,20 @@
+<div class="research-stats" role="group" aria-label="Research and open-source metrics"
+     data-feed="https://raw.githubusercontent.com/{{ site.repository }}/homepage-metrics/metrics.json"
+     data-scholar="{{ site.data.metrics.scholar.checked }}" data-github="{{ site.data.metrics.github.checked }}">
+  <a class="metric" href="{{ site.author.googlescholar }}" target="_blank" rel="noopener" title="Works listed on Google Scholar, including preprints">
+    <span class="value">{{ site.data.metrics.scholar.publications }}</span>
+    <span class="caption"><i class="fas fa-book-open" aria-hidden="true"></i>Publications</span>
+  </a>
+  <a class="metric" href="{{ site.author.googlescholar }}" target="_blank" rel="noopener" title="All-time citations on Google Scholar">
+    <span class="value">{{ site.data.metrics.scholar.citations }}</span>
+    <span class="caption"><i class="fas fa-quote-right" aria-hidden="true"></i>Citations</span>
+  </a>
+  <a class="metric" href="{{ site.author.googlescholar }}" target="_blank" rel="noopener" title="All-time h-index on Google Scholar">
+    <span class="value">{{ site.data.metrics.scholar.h_index }}</span>
+    <span class="caption"><i class="fas fa-chart-line" aria-hidden="true"></i>h-index</span>
+  </a>
+  <a class="metric" href="https://github.com/haiyuanwan" target="_blank" rel="noopener" title="Stars across {{ site.data.metrics.github.projects }} open-source projects I’ve contributed to">
+    <span class="value" id="github-total">{{ site.data.metrics.github.stars }}</span>
+    <span class="caption"><i class="fab fa-github" aria-hidden="true"></i>GitHub Stars</span>
+  </a>
+</div>

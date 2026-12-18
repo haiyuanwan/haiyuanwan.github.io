@@ -2,4 +2,4 @@
 <script src="{{ '/assets/js/experience-service.js' | relative_url }}" defer></script>
 
 {% include analytics.html %}
-{% include fetch_google_scholar_stats.html %}
+{% if page.url == "/" %}<script defer src="{{ '/assets/js/research-metrics.js' | relative_url }}"></script>{% endif %}
