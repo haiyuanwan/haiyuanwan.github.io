@@ -324,7 +324,8 @@ Jianbao Cao†, Zhangrui Zhao†, Bohan Feng†, Zixuan Hu, Rui Li, **Haiyuan Wa
 
 # 🎬 Demos
 
-<div class='paper-box' id="demo-anydive"><div class='paper-box-image'><div class="paper-figure"><div class="badge">Demo</div><a href="https://github.com/jd-opensource/AnyDive/blob/main/docs/media/AnyDive-Full.mp4"><img src="images/anydive-cover.jpg" alt="AnyDive demo featuring web search, robot typing, and dual-arm manipulation" loading="lazy" width="100%"></a></div></div>
+<div id="demo-anydive" aria-hidden="true" style="position: relative; top: -3rem;"></div>
+<div class='paper-box'><div class='paper-box-image'><div class="paper-figure"><div class="badge">Demo</div><a href="https://github.com/jd-opensource/AnyDive/blob/main/docs/media/AnyDive-Full.mp4"><img src="images/anydive-cover.jpg" alt="AnyDive demo featuring web search, robot typing, and dual-arm manipulation" loading="lazy" width="100%"></a></div></div>
 <div class='paper-box-text' markdown="1">
 
 [**AnyDive**](https://github.com/jd-opensource/AnyDive)
