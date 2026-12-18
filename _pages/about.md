@@ -22,6 +22,7 @@ I am actively looking for research collaborations and discussions. Feel free to 
 {% include research-metrics.html %}
 
 # 🔥 News
+- *2026.12*: 🎙️ We open-sourced [**AnyDive**](https://github.com/jd-opensource/AnyDive) for real-time voice control of computers, phones, and simulated robots. [Demo](#demo-anydive)
 - *2026.11*: 🖥️ Two new preprints on GUI agents. [**GUI-JEV**](#paper-gui-jev) predicts actions directly from screenshots, and [**Harness Tax**](#paper-harness-tax) studies how the choice of interface affects agent performance.
 - *2026.11*: 🧩 [**Uni-MOPD**](#paper-uni-mopd) combines multimodal specialists into one model through merging and distillation. [Research blog](https://amberheart.github.io/Uni-MOPD/articles/) · [Models](https://huggingface.co/collections/AmberHeart/uni-mopd)
 - *2026.11*: 🤖 [**ROSWORLD**](#paper-rosworld) tests whether agents can complete the same desktop tasks when a simulated robot operates the keyboard and mouse. [Watch the demo](https://miles629.github.io/ROSWORLD/#demo)
@@ -322,6 +323,21 @@ Jianbao Cao†, Zhangrui Zhao†, Bohan Feng†, Zixuan Hu, Rui Li, **Haiyuan Wa
 </div>
 
 # 🎬 Demos
+
+<div class='paper-box' id="demo-anydive"><div class='paper-box-image'><div class="paper-figure"><div class="badge">Demo</div><a href="https://github.com/jd-opensource/AnyDive/blob/main/docs/media/AnyDive-Full.mp4"><img src="images/anydive-cover.jpg" alt="AnyDive demo featuring web search, robot typing, and dual-arm manipulation" loading="lazy" width="100%"></a></div></div>
+<div class='paper-box-text' markdown="1">
+
+[**AnyDive**](https://github.com/jd-opensource/AnyDive)
+
+Joy Future Academy · **Haiyuan Wan** (Contributor)
+
+AnyDive lets you control computers, phones, and simulated robots by voice. You can interrupt a task mid-action, correct a step, and ask the agent to continue.
+
+[<i class="fab fa-github"></i> **Code**](https://github.com/jd-opensource/AnyDive) &nbsp;·&nbsp;
+[<i class="fas fa-play-circle"></i> **Demo video**](https://github.com/jd-opensource/AnyDive/blob/main/docs/media/AnyDive-Full.mp4) &nbsp;·&nbsp;
+[<i class="fas fa-download"></i> **Releases**](https://github.com/jd-opensource/AnyDive/releases)
+</div>
+</div>
 
 <div class='paper-box' id="demo-happyoyster"><div class='paper-box-image'><div><div class="badge">Demo</div><img src='images/alibaba.png' alt="HappyOyster 1.0" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
